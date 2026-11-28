@@ -13,13 +13,13 @@
 
 ### 🚀 About Me (Animated)
 
-- 🔭 Currently working on **[E-Commerce Jewelry Shop Website](https://github.com/oceanpacific544-eng/ECOMERCIAL-JEW-SHOP-WEBSITE-)** & **[AI Studio App](https://aistudio.google.com/apps/51e8e97a-4283-4458-b22b-bb2ba67b57ee?showPreview=true&showAssistant=true)**
+- 🔭 Currently working on **[Hotel Booking Web](https://github.com/oceanpacific544-eng/HOTEL-BOOKING-WEB)** & **[AI Studio App](https://aistudio.google.com/apps/51e8e97a-4283-4458-b22b-bb2ba67b57ee?showPreview=true&showAssistant=true)**
 - 🌱 Currently learning **Operating Systems (OS internals & Linux systems)**
 - 📝 Regularly writing about **Ethical Hacking & Hacker Life** *(add your blog/Medium/Hashnode link here)*
 - 💬 Ask me about **Full Stack Web Development & Security Mindset**
 - 📫 Reach me at **oceanpacific544@gmail.com**
 - 📄 Experience & background on **[LinkedIn](https://www.linkedin.com/in/prashant-kumar-b37515434/)**
-- ⚡ Fun fact: **Student developer building across full-stack apps, e-commerce platforms, and security**
+- ⚡ Fun fact: **Student developer building across full-stack apps, booking platforms, and security**
 
 ---
 
@@ -56,9 +56,8 @@
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **E-Commerce Jewelry Shop Website** | Online jewelry storefront with product showcase and shopping features. | [Repo](https://github.com/oceanpacific544-eng/ECOMERCIAL-JEW-SHOP-WEBSITE-) |
-| **AI Studio Web App** | Interactive AI-powered application built on Google AI Studio. | [Live App](https://aistudio.google.com/apps/51e8e97a-4283-4458-b22b-bb2ba67b57ee?showPreview=true&showAssistant=true) |
 | **Hotel Booking Web** | Web application for browsing stays and managing hotel bookings. | [Repo](https://github.com/oceanpacific544-eng/HOTEL-BOOKING-WEB) \| [Live App](https://aistudio.google.com/apps/1a416217-0123-4c3c-969f-924008bb35cd?showPreview=true&showAssistant=true&appParams=location&fullscreenApplet=true) |
+| **AI Studio Web App** | Interactive AI-powered application built on Google AI Studio. | [Live App](https://aistudio.google.com/apps/51e8e97a-4283-4458-b22b-bb2ba67b57ee?showPreview=true&showAssistant=true) |
 
 ---
 
