@@ -1,0 +1,6 @@
+{
+  "name": "The Aurelia — Luxury Palace Hotel & Suites",
+  "description": "An editorial luxury hotel booking experience for The Aurelia Udaipur, featuring curated suites, live availability and tariff calculation, and instant reservation passes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
