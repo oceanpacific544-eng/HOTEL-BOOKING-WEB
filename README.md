@@ -13,7 +13,7 @@
 
 ### 🚀 About Me (Animated)
 
-- 🔭 Currently working on **[Hotel Booking Web](https://github.com/oceanpacific544-eng/HOTEL-BOOKING-WEB)** & **[AI Studio App](https://aistudio.google.com/apps/51e8e97a-4283-4458-b22b-bb2ba67b57ee?showPreview=true&showAssistant=true)**
+- 🔭 Currently working on **[Hotel Booking Web](https://the-aurelia-luxury-palace-hotel-suites.ai.studio/) & **[AI Studio App](https://aistudio.google.com/apps/51e8e97a-4283-4458-b22b-bb2ba67b57ee?showPreview=true&showAssistant=true)**
 - 🌱 Currently learning **Operating Systems (OS internals & Linux systems)**
 - 📝 Regularly writing about **Ethical Hacking & Hacker Life** *(add your blog/Medium/Hashnode link here)*
 - 💬 Ask me about **Full Stack Web Development & Security Mindset**
